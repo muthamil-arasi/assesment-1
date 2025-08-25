@@ -1,0 +1,31 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+@media(min-width:768px){
+    .profile{
+        height: 20px;
+        width: 20px;
+    }
+    .total{
+    height: 2000px;
+    width: 2000px;
+    background-color: rgb(36, 33, 33);
+    color: white;
+}
+.back{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(41, 3, 3);
+}
+
+
+}
+
+
+@media(min-width:1024px){
+
+
+}
